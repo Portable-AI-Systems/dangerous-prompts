@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "publish": true,
+  "slug": "dangerous-prompts",
+  "name": "Dangerous Prompts",
+  "subtitle": "Create Professional AI Prompts",
+  "description": "Design, refine and validate professional prompts.",
+  "status": "in-preparation",
+  "presentation": {
+    "audience": "Professionals who want to structure and improve AI instructions.",
+    "features": [
+      "Define the objective and constraints.",
+      "Create structured prompts.",
+      "Refine prompts against expected outputs."
+    ],
+    "workflow": [
+      "Describe the task and audience.",
+      "Design the prompt.",
+      "Review and refine the result."
+    ],
+    "outputs": [
+      "Prompt drafts",
+      "Refined instructions",
+      "Review criteria"
+    ]
+  },
+  "download": {
+    "access": "unavailable"
+  }
+}
